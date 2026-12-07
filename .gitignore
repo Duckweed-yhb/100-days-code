@@ -1,10 +1,49 @@
 # ===== Python =====
-venv
-.idea
+venv/
+.venv/
+.idea/
 *.pyc
-__pycache__
+__pycache__/
+*.egg-info/
+.pytest_cache/
 
-# ===== Visual Studio Code =====
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Java / Kotlin =====
+*.class
+*.jar
+out/
+*.iml
+*.kotlin_module
+
+# ===== C / C++ =====
+*.o
+*.obj
+*.exe
+*.out
+
+# ===== C# / .NET =====
+bin/
+obj/
+*.user
+.vs/
+
+# ===== Go =====
+*.test
+vendor/
+
+# ===== Rust =====
+/target
+**/target
+Cargo.lock
+
+# ===== MoonBit =====
+/target
+.mooncakes/
+_build/
+
+# ===== 编辑器 / 系统 =====
 .vscode/*
 .vscode/**
 !.vscode/settings.json
@@ -12,8 +51,12 @@ __pycache__
 !.vscode/launch.json
 !.vscode/extensions.json
 .history
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# ===== Rust =====
-/target
-**/target
-Cargo.lock
+# ===== 大体积课件与工具产物（不入库） =====
+*.key
+*.pptx
+*.ttf
+*.lprof
